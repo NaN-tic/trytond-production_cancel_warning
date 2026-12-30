@@ -1,3 +1,9 @@
 #
 msgid ""
 msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:ir.message,text:are_you_sure"
+msgid ""
+"Production \"%(production)s\" will be cancelled, are you sure you want to "
+"continue?"
+msgstr "Es cancel·larà la producció \"%(production)s\". Segur que vols continuar?"
